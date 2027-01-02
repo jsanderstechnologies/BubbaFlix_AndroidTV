@@ -1,10 +1,10 @@
 {
-  "version": "1.0.0-nightly.20270101",
-  "versionName": "1.0.0-nightly.20270101",
-  "versionCode": 20270101,
-  "build": 20270101,
+  "version": "1.0.0-nightly.20270102",
+  "versionName": "1.0.0-nightly.20270102",
+  "versionCode": 20270102,
+  "build": 20270102,
   "name": "BubbaFlix TV (Nightly)",
   "channel": "nightly",
   "apkUrl": "https://github.com/jsanderstechnologies/BubbaFlix_AndroidTV/releases/download/nightly/BubbaFlixTV-Nightly.apk",
-  "releaseNotes": "Automated Nightly Build (1.0.0-nightly.20270101)"
+  "releaseNotes": "Automated Nightly Build (1.0.0-nightly.20270102)"
 }
